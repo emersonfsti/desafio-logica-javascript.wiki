@@ -3,8 +3,11 @@
 **Código de Solução:**
 
 ```javascript
-let nome = 'Seu Nome'; // Substitua 'Seu Nome' pelo seu nome real
-let idade = 25; // Substitua 25 pela sua idade
-let cidade = 'Sua Cidade'; // Substitua 'Sua Cidade' pela sua cidade
 
-console.log(nome, idade, cidade);
+let meuNome = "Emerson"; 
+let minhaIdade = 44; 
+let minhaCidade = "São Paulo"; 
+
+console.log("Meu nome é " + meuNome + ", eu tenho " + minhaIdade + " anos, e moro na cidade de " + minhaCidade);
+
+```
