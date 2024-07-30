@@ -1,5 +1,19 @@
 ---
 
+## Exercício 0004: A Equipe dos Super-Heróis
+
+**Código de Solução:**
+```javascript
+// Passo 1: Criar variáveis para o nome e superpoder do herói
+let nomeHeroi = "Homem-Aranha";
+let superpoderHeroi = "Força, agilidade e teias de aranha";
+
+// Passo 2: Exibir uma mensagem combinando o nome do herói com seu superpoder
+console.log(`O herói ${nomeHeroi} possui o superpoder de ${superpoderHeroi}.`);
+```
+
+---
+
 ## Exercício 0002: A Festa dos Números
 
 **Código de Solução:**
