@@ -14,4 +14,4 @@ Vamos manter o ritmo e continuar contribuindo com novos desafios!
 
 Um grande abraço a todos e ótimo trabalho!
 
-[Eeu nome]
+[Seu nome]
