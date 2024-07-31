@@ -1,4 +1,4 @@
-## Título: Exercício [Número do Exercício]: [Título do Exercício]
+**Título: Exercício [Número do Exercício]: [Título do Exercício]**
 
 Descrição:
 
